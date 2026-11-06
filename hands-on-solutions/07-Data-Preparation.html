@@ -7940,7 +7940,7 @@ min     0.000
 50%     0.455
 75%    20.097
 max    46.235
-&lt;class 'pandas.core.frame.DataFrame'&gt;
+&lt;class 'pandas.DataFrame'&gt;
 RangeIndex: 293 entries, 0 to 292
 Data columns (total 1 columns):
  #   Column  Non-Null Count  Dtype  
@@ -8010,7 +8010,13 @@ ith_packets: 0
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
 <pre>ith_packets: 80000
 len(flows): 44707
-total number of flows: 44707. Num of flows &lt; 2 pkts: 39869, and &gt;=2 pkts: 4838 without timeout splitting.
+</pre>
+</div>
+</div>
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
+<pre>total number of flows: 44707. Num of flows &lt; 2 pkts: 39869, and &gt;=2 pkts: 4838 without timeout splitting.
 kept flows: 4766. Each of them has at least 2 pkts after timeout splitting.
 flow_durations.shape: (4766, 1)
           col_0
@@ -8022,7 +8028,7 @@ min       0.000
 50%       5.075
 75%       7.065
 max   12889.480
-&lt;class 'pandas.core.frame.DataFrame'&gt;
+&lt;class 'pandas.DataFrame'&gt;
 RangeIndex: 4766 entries, 0 to 4765
 Data columns (total 1 columns):
  #   Column  Non-Null Count  Dtype  
@@ -8250,7 +8256,7 @@ After splitting flows, the number of subflows: 4795 and each of them has at leas
 <div class="jp-InputPrompt jp-InputArea-prompt">In [10]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-ipython3"><pre><span></span><span class="n">hds</span> <span class="o">=</span> <span class="n">hd</span><span class="o">.</span><span class="n">loc</span><span class="p">[:,:</span><span class="mi">5</span><span class="p">]</span>
+<div class="highlight hl-ipython3"><pre><span></span><span class="n">hds</span> <span class="o">=</span> <span class="n">hd</span><span class="o">.</span><span class="n">loc</span><span class="p">[:,:</span><span class="mi">5</span><span class="p">]</span><span class="o">.</span><span class="n">copy</span><span class="p">()</span>
 <span class="n">hds</span><span class="o">.</span><span class="n">shape</span>
 </pre></div>
 </div>
@@ -8277,8 +8283,7 @@ After splitting flows, the number of subflows: 4795 and each of them has at leas
 <div class="jp-InputPrompt jp-InputArea-prompt">In [11]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-ipython3"><pre><span></span><span class="n">pd</span><span class="o">.</span><span class="n">set_option</span><span class="p">(</span><span class="s1">'mode.chained_assignment'</span><span class="p">,</span> <span class="kc">None</span><span class="p">)</span>
-<span class="n">hds</span><span class="p">[</span><span class="s1">'label'</span><span class="p">]</span> <span class="o">=</span> <span class="mi">0</span>
+<div class="highlight hl-ipython3"><pre><span></span><span class="n">hds</span><span class="p">[</span><span class="s1">'label'</span><span class="p">]</span> <span class="o">=</span> <span class="mi">0</span>
 <span class="n">ld</span><span class="p">[</span><span class="s1">'label'</span><span class="p">]</span> <span class="o">=</span> <span class="mi">1</span>
 </pre></div>
 </div>
@@ -8649,7 +8654,7 @@ After splitting flows, the number of subflows: 4795 and each of them has at leas
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide" id="cell-id=c1fde8cc">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs celltag_hide" id="cell-id=c1fde8cc">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8662,20 +8667,6 @@ After splitting flows, the number of subflows: 4795 and each of them has at leas
 
 <span class="n">lr</span> <span class="o">=</span> <span class="n">LogisticRegression</span><span class="p">(</span><span class="n">random_state</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span><span class="o">.</span><span class="n">fit</span><span class="p">(</span><span class="n">features</span><span class="p">,</span> <span class="n">targets</span><span class="p">)</span>
 </pre></div>
-</div>
-</div>
-</div>
-</div>
-<div class="jp-Cell-outputWrapper">
-<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
-</div>
-<div class="jp-OutputArea jp-Cell-outputArea">
-<div class="jp-OutputArea-child">
-<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
-<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="application/vnd.jupyter.stderr" tabindex="0">
-<pre>/Users/feamster/Documents/teaching/ml/ml-systems-solutions/.venv/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:455: OptimizeWarning: Unknown solver options: iprint
-  opt_res = optimize.minimize(
-</pre>
 </div>
 </div>
 </div>

@@ -1,6 +1,6 @@
 # Hands-on solutions
 
-Solutions to the in-class hands-ons for *Machine Learning for Computer Systems (CMSC 25422 / DATA 35422), Autumn 2026*, pushed here by the
+Solutions to the in-class hands-ons for *Machine Learning*, pushed here by the
 instructor after each one has been done in class. Each is the completed,
 executed notebook, with its outputs, plus an HTML rendering.
 
