@@ -21,6 +21,7 @@ executed notebook, with its outputs, plus an HTML rendering.
 | 08 | ML Pipeline | [notebook](08-ML-Pipeline.ipynb) | [html](08-ML-Pipeline.html) |
 | 09 | Naive Bayes | [notebook](09-Naive-Bayes.ipynb) | [html](09-Naive-Bayes.html) |
 | 10 | Linear Regression | [notebook](10-Linear-Regression.ipynb) | [html](10-Linear-Regression.html) |
+| 11 | Logistic Regression | [notebook](11-Logistic-Regression.ipynb) | [html](11-Logistic-Regression.html) |
 
 These files are for you. Please do not post them publicly or share them with
 students who have not yet done the hands-on in class.
