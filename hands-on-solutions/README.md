@@ -23,6 +23,7 @@ executed notebook, with its outputs, plus an HTML rendering.
 | 10 | Linear Regression | [notebook](10-Linear-Regression.ipynb) | [html](10-Linear-Regression.html) |
 | 11 | Logistic Regression | [notebook](11-Logistic-Regression.ipynb) | [html](11-Logistic-Regression.html) |
 | 12 | Trees Ensembles | [notebook](12-Trees-Ensembles.ipynb) | [html](12-Trees-Ensembles.html) |
+| 13 | Deep Learning | [notebook](13-Deep-Learning.ipynb) | [html](13-Deep-Learning.html) |
 
 These files are for you. Please do not post them publicly or share them with
 students who have not yet done the hands-on in class.
