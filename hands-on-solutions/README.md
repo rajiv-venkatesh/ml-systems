@@ -27,6 +27,8 @@ executed notebook, with its outputs, plus an HTML rendering.
 | 14 | nPrint | [notebook](14-nPrint.ipynb) | [html](14-nPrint.html) |
 | 15 | Dimensionality Reduction | [notebook](15-Dimensionality-Reduction.ipynb) | [html](15-Dimensionality-Reduction.html) |
 | 16 | Clustering | [notebook](16-Clustering.ipynb) | [html](16-Clustering.html) |
+| 17 | Diffusion | [notebook](17-Diffusion.ipynb) | [html](17-Diffusion.html) |
+| 19 | Reinforcement | [notebook](19-Reinforcement.ipynb) | [html](19-Reinforcement.html) |
 
 These files are for you. Please do not post them publicly or share them with
 students who have not yet done the hands-on in class.
