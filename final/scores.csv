@@ -1,0 +1,54 @@
+question,part,kind,points,max,transcript,ocr_read,key,comment,graded_from
+1,1a,yes_no,1,1,,yes,yes,,image analysis
+1,1b,free,1,1,"Although the assumption of independent features is false, NBS still works as a spam classifier because while spam probability is usually wrong, the class ranking and thus the classification are usually right.","Although the assumption if indegendent features is false, Mi shul words is i spain classier been fble spin probabili in usually wrong, the class ranking and tas the elsing me sually rigkt",,Full credit,ocr text
+2,2a,free,1,1,"We have two modes of data, and since data flows are larger, squared error pulls the LS line towards these flows and away from the ACK flows, so the ACK flows are served particularly badly as they are smaller.","We has the mates if side, and since dots flous are larger, squared erner pulls de Is like towards these flows and away for the All flands, so the ACk flews are stred partner badly st a smaller.",,Full credit,ocr text
+2,2b,short,1,1,Use absolute error loss instead,Use absolute error loss insteadl,,Full credit,ocr text
+2,2c,short,1,1,"Classify data vs. ACK [illegible], model separately","Classily data us fik lot, mael separately",,Full credit,ocr text
+3,3a,yes_no,1,1,,no,no,,image analysis
+3,3b,free,1,1,"We can use basis expansion (x, x², x³) while the model parameters are still linear in order to model non linear latency. A kernel could also work here.","We can use basis expansion Ex, x. "" white the model paramehrs are still liait in erder de martel up birt",,Full credit,ocr text
+4,4a,short,0,1,IP address of destination,IP adleess of destination,,IP address is not the field.,ocr text
+4,4b,short,1,1,These features are encrypted.,"Rese features are encrypted,",,Full credit: encrypted.,ocr text
+5,5a,short,1,1,Request rate per window,Request rate per windows,,Full credit,ocr text
+5,5b,short,1,1,Flow duration,Flow duration,,Full credit,ocr text
+5,5c,short,1,1,Confidence level,Confidence level,,Full credit,ocr text
+6,6,free,3,3,Attack Attack Benign Benign,Attack Attack Benign benign,,Full credit,image
+7,7a,short,1,1,1 bit,bit,,Full credit,image
+7,7b,short,1,1,[illegible],1,,Full credit,ocr text
+7,7c,yes_no,0.5,0.5,,yes,yes,,image analysis
+7,7d,free,0.5,0.5,Early stopping can hurt too — there are cases (as in XOR-like data) where no single split helps but two or more would help a lot!,"(Answer inside the box) Early quit ba pen - there a cets casin don-le dati white no singh split helps but the or more would help a, lot!",,Full credit,ocr text
+8,8,choice,2,2,,ABDE,ABDE,,image analysis
+9,9,free,2,2,"Livestream mode has a constant stream of packet traffic, while motion detection mode has short bursts of packet traffic only when motion is detected, making classification relatively easy.","Livestream make has a constant stream et prefect trait, sahile motions detenton mole has short words of pacet to only bin mobo is debetel, maky classifiend. relatedly easy.",,Full credit,ocr text
+10,10a,short,0.5,0.5,Small amount of data,Small cata,,Full credit: small amount of data is a valid reason.,image
+10,10b,short,0.5,0.5,Data was linearly separable,Data was linearly separable,,Full credit,ocr text
+10,10c,short,1,1,When you have a large amount of raw data.,When you have a large amount if raw dete,,Full credit,ocr text
+11,11a,short,1,1,Faster clustering,Faster clustering,,Full credit,ocr text
+11,11b,short,1,1,To remove noise,,,Full credit,image
+12,12a,free,1,1,E; Far out along PC2.,,,Full credit,image
+12,12b,short,1,1,E,,,Full credit; smudged but appears E,image
+12,12c,free,1,1,Far out along PC2.,Far eut along. PC2.,,Full credit: far along PC2.,ocr text
+13,13a,short,0.5,0.5,,,,Full credit,
+13,13b,short,0.5,0.5,% variance explained,% variance explaina,,Full credit,ocr text
+13,13c,short,0.5,0.5,Distribution-based,Distribution baite,,Full credit,ocr text
+13,13d,short,0.5,0.5,Density-based (DBSCAN),Densing - bad (DBSCA [outside box] 3 к',,Full credit,ocr text
+14,14a,yes_no,1,1,,yes,yes,,image analysis
+14,14b,free,1,1,"An autoencoder or clustering algorithm might be better at classification of these data, and those unsupervised models don't use the labels even if they exist.","An autoanader er chas algerthy might he better et classification of thee date, an as unsupernsed mockets don't exist.",,Full credit,image
+15,15,free,3,3,"1) A, B, C, D 2) E, F, G 3) H","1) A. B, C, D 27 E,F,9 3) 4",,Full credit,ocr text
+16,16a,short,0.25,0.25,,,,Full credit,
+16,16b,short,0.25,0.25,R U N R U R U N,U,,Full credit,ocr text
+16,16c,short,0.25,0.25,R U N R U R U N,N,,Full credit,ocr text
+16,16d,short,0.25,0.25,R U N R U R U N,R,,Full credit,ocr text
+16,16e,short,0.25,0.25,U,V,,Full credit,image
+16,16f,short,0.25,0.25,R U N R U R U N,R,,Full credit,ocr text
+16,16g,short,0.25,0.25,U,,,Full credit,image
+16,16h,short,0.25,0.25,N,,,Full credit,image
+17,17a,short,1,1,Diffusion models start from random noise and then denoise over steps to generate new traffic.,models st fam send not in her serge slept to generate new trattien,,Full credit,image
+17,17b,short,1,1,Timestamps may be out of order so the capture is nonsense.,Timestamps man he sit of ordir so the capture is nonsense.,,Full credit,image
+17,17c,short,1,1,"Protocols are state machines, so SSMs work better than transformers","Protocols are state: machires, so SIMs worle better Man transfermers",,Full credit,ocr text
+18,18,choice,1.5,2,,ABDF,ADF,,image analysis
+19,19a,short,1,1,Current choice of channel,Current choice of channel,,Full credit,image
+19,19b,short,1,1,Change channel,Change channel,,Full credit,image
+19,19c,short,1,1,Negatve latency,Negatre latenny,,Full credit,ocr text
+20,20,choice,2,2,,BCEF,BCEF,,image analysis
+21,21a,short,0.5,0.5,,,,"review: completion: box has a written '5' (light pencil), misread as blank",
+21,21b,short,0.5,0.5,5 6,6,,completion credit,
+21,21c,free,1,1,Hands-on activities are great at getting the ideas across. Generative models was more theoretical and so less intersting than I expected.,Hands-on actintes are great at getty the idles across. Generate modely was more toretical and so less interesty pan! Expectel.,,completion credit,
